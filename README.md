@@ -41,7 +41,6 @@ Estudiante de 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM) en Madrid
 ### [TFC — Roguelite Cyberpunk + API REST](https://github.com/WolffeX-ESP/proyecto-tfc-rogue)
 API REST en **Java 21 + Spring Boot 3 + Hibernate + PostgreSQL** con frontend **Angular 19**, junto al videojuego 2D en **Godot**. Incluye wiki interactiva para questlog.
 
-![Vista previa del proyecto](https://via.placeholder.com/600x300?text=TFC+Roguelite+Cyberpunk)
 
 ### Dotfiles CachyOS + HyDE
 Configuración reproducible de escritorio **Wayland** (CachyOS, Hyprland, HyDE), scripts en **Fish** y gestión de modelos locales de IA.
